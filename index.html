@@ -3,8 +3,8 @@
 <title>Privacy Policy – YieldHound</title><link rel="stylesheet" href="style.css"></head><body>
 <nav><a href="./">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy for YieldHound</h1>
-<p class="meta">Effective date: November 21, 2026</p>
-<p>YieldHound ("the app") is published by Emran Chowdhury, Tech Fin Special ("we", "us"). This policy explains what information the app collects, how it is used, and the choices you have.</p>
+<p class="meta">Effective date: November 21, 2026<br>Last updated: November 29, 2026</p>
+<p>YieldHound ("the app") is published by Emran Chowdhury, Tech Fin Special ("we", "us"). This policy explains what information the app and the YieldHound connector for Claude and ChatGPT collect, how it is used, and the choices you have.</p>
 
 <h2>What the app does</h2>
 <p>YieldHound helps real estate investors find single-family rental homes in the United States that meet a target cash flow or cash-on-cash return. You enter a city or zip code and your investment assumptions, and the app analyzes active listings for that area.</p>
@@ -23,22 +23,36 @@
 <li>To run searches and show and save your results.</li>
 <li>To enforce the free search limit and unlock Pro features when you subscribe.</li>
 <li>To send sign-in emails you request.</li>
+<li>To run the connector when you use YieldHound from Claude or ChatGPT.</li>
 <li>To keep the service secure and fix problems.</li>
 </ul>
 <p>We do not sell your personal information and we do not use it for advertising.</p>
 
-<h2>Service providers</h2>
-<p>We share information only with providers that help us run the app, under their own privacy terms:</p>
+<h2>Claude and ChatGPT connector</h2>
+<p>The same YieldHound account can be used from Claude and ChatGPT through the YieldHound connector, published by Tech Fin Special. There is no separate connector account. YieldHound is not affiliated with Anthropic or OpenAI.</p>
+<p>The connector is used with an email account. A guest session from the apps is not accepted until you add an email.</p>
+<p>YieldHound receives the arguments of the tool calls: location, price, rent, assumptions and notes. It does not receive the rest of your chat with Claude or ChatGPT.</p>
 <ul>
-<li><strong>Supabase</strong> (database, sign-in and server functions).</li>
+<li><strong>Account email.</strong> We use the email on your YieldHound account to sign the connector in and to match the connection to that account.</li>
+<li><strong>Search inputs.</strong> We receive the location (city, state or zip code), price, rent, assumptions and notes sent with a request. Searches made through Claude or ChatGPT are stored on your YieldHound account, the same as searches made in the apps.</li>
+<li><strong>Saved deals.</strong> Deals and notes you save from the connector are stored on your account with the deals you save in the apps.</li>
+<li><strong>OAuth tokens.</strong> Connecting Claude or ChatGPT uses OAuth. Access tokens last about one hour and are not stored. Refresh tokens are stored only as a hash and last up to 30 days, so the connection can stay signed in. We do not receive your Claude or ChatGPT password.</li>
+</ul>
+<p>Saved deals, searches and your plan are stored in YieldHound's database (Supabase). Rent and listing data is requested from RentCast. We send the location you search, not your identity. The mortgage average is the Freddie Mac 30-year rate, requested from FRED (Federal Reserve Bank of St. Louis). No personal information is sent with that request.</p>
+<p>We keep connector searches and saved deals with your account until you delete them or delete the account. OAuth access tokens are not kept. Refresh-token hashes are kept for up to 30 days, or until that connection ends. Deleting a saved deal from the connector deletes that deal. Deleting your YieldHound account still follows the app's delete-account path: <strong>Account → Delete account</strong>, or an email to us. That deletion removes the account, including connector searches and saved deals.</p>
+
+<h2>Service providers</h2>
+<p>We share information only with providers that help us run the app and the connector, under their own privacy terms:</p>
+<ul>
+<li><strong>Supabase</strong> (database, sign-in and server functions). The connector stores your account, email, searches, saved deals and plan here.</li>
 <li><strong>RevenueCat</strong> (in-app subscription management), along with Apple App Store and Google Play billing.</li>
 <li><strong>Stripe</strong> (web subscriptions).</li>
-<li><strong>RentCast</strong> (property listings and rent estimates). We send the location you search, not your identity.</li>
-<li><strong>FRED, Federal Reserve Bank of St. Louis</strong> (current mortgage rates). No personal information is sent.</li>
+<li><strong>RentCast</strong> (property listings and rent estimates), including for connector searches. We send the location you search, not your identity.</li>
+<li><strong>FRED, Federal Reserve Bank of St. Louis</strong> (Freddie Mac 30-year mortgage rates), including for the connector. No personal information is sent.</li>
 </ul>
 
 <h2>Data retention and deletion</h2>
-<p>We keep your account data until you delete your account. You can delete your account at any time in the app under <strong>Account → Delete account</strong>. This permanently removes your account, searches and saved deals. Cached property data that is not linked to you may be kept for a short time. If you have a subscription through the App Store or Google Play, cancel it in your store account settings, since deleting your YieldHound account does not cancel store billing. You can also email us to request deletion.</p>
+<p>We keep your account data until you delete your account. You can delete your account at any time in the app under <strong>Account → Delete account</strong>. This permanently removes your account, searches and saved deals, including searches and saved deals created through Claude or ChatGPT. Deleting one saved deal from the connector deletes that deal only. Cached property data that is not linked to you may be kept for a short time. Connector access tokens are not stored. Refresh-token hashes from the connector are kept for up to 30 days, or until that connection ends. If you have a subscription through the App Store or Google Play, cancel it in your store account settings, since deleting your YieldHound account does not cancel store billing. You can also email us to request deletion.</p>
 
 <h2>Security</h2>
 <p>Data is sent over encrypted connections (HTTPS). Access to your saved data is restricted to your account by database security rules.</p>
@@ -50,8 +64,8 @@
 <p>Depending on where you live, you may have rights to access, correct or delete your personal information. Contact us and we will respond within 30 days.</p>
 
 <h2>Changes to this policy</h2>
-<p>We may update this policy. We will change the effective date above and, for significant changes, notify you in the app.</p>
+<p>We may update this policy. We will change the last updated date above and, for significant changes, notify you in the app.</p>
 
 <h2>Contact</h2>
-<p>Emran Chowdhury, Tech Fin Special<br>Email: <a href="mailto:emranbuet2002@gmail.com">emranbuet2002@gmail.com</a></p>
+<p>Questions about this policy or the Claude and ChatGPT connector:<br>Emran Chowdhury, Tech Fin Special<br>Email: <a href="mailto:emranbuet2002@gmail.com">emranbuet2002@gmail.com</a></p>
 </body></html>
